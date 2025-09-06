@@ -1,0 +1,13 @@
+palabra=(input("Introduzca la palabra: "))
+cantpalabras=len(palabra)-1
+mitad=cantpalabras/2
+aux=0
+for i in range(cantpalabras):
+    if palabra[i]==palabra[cantpalabras-i]:
+        aux=aux+1
+    
+
+if aux==cantpalabras:
+    print("Es palindromo")
+else:
+    print("No es palindromo")
